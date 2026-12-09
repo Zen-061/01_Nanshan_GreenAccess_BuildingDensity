@@ -1,0 +1,2 @@
+# 01_Nanshan_GreenAccess_BuildingDensity
+深圳南山区绿地500m可达性与建筑密度分析：QGIS/PostGIS/Python空间数据处理、Voronoi唯一归属、K-Means聚类与Leaflet WebGIS交互演示。
