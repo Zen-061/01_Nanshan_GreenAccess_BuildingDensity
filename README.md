@@ -26,7 +26,7 @@
 
 本项目基于 Leaflet 搭建轻量 WebGIS 演示页面，将 QGIS/PostGIS 处理后的绿地、道路、建筑和建筑密度分级结果进行可视化，并支持属性查询与空间交互。
 
--- 在线演示：[点击查看 WebGIS Demo](https://你的GitHub用户名.github.io/01_Nanshan_GreenAccess_BuildingDensity/webgis/)
+-- 在线演示：[点击查看 WebGIS Demo](https://github.com/Zen-061/01_Nanshan_GreenAccess_BuildingDensity/blob/main/webgis/index.html/)
 - 本地运行：直接用浏览器打开 `webgis/index.html`
 - 技术栈：HTML、JavaScript、Leaflet、Turf.js、GeoJSON
 
