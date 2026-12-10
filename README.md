@@ -21,10 +21,12 @@
   <b>图 2：基于 K-Means 算法的绿地供需特征空间聚类（无监督学习）</b><br>
   <i>说明：提取“可达面积”与“建筑密度”特征进行聚类。紫色簇代表高密度低可达的“空间剥夺区”；黄色簇代表高可达低密度的“优质宜居区”。</i>
 </p>
+
 ### 3.WebGIS 交互演示
 
 本项目基于 Leaflet 搭建轻量 WebGIS 演示页面，将 QGIS/PostGIS 处理后的绿地、道路、建筑和建筑密度分级结果进行可视化，并支持属性查询与空间交互。
 
+-- 在线演示：[点击查看 WebGIS Demo](https://你的GitHub用户名.github.io/01_Nanshan_GreenAccess_BuildingDensity/webgis/)
 - 本地运行：直接用浏览器打开 `webgis/index.html`
 - 技术栈：HTML、JavaScript、Leaflet、Turf.js、GeoJSON
 
